@@ -89,26 +89,26 @@ http://localhost/tripNshow
 
 ## 📸 Screenshots
 
-(Add your UI screenshots here for better presentation)
+(Add your UI screenshots here)
 
 ---
 
 ## 🚀 Future Enhancements
 
 * 💳 Payment Gateway Integration
-* 🌐 Cloud Deployment (AWS / Vercel)
-* 📱 Fully Responsive Design
-* 🔐 Enhanced Security
+* 🌐 Cloud Deployment
+* 📱 Responsive Design Improvements
+* 🔐 Advanced Security Features
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Contributors
 
-**Hemanth Regana**
-📧 [reganahemanth39@gmail.com](mailto:reganahemanth39@gmail.com)
+* **Hemanth Regana**
+* **Dheeraj MB**
 
 ---
 
-## ⭐ Show Your Support
+## ⭐ Support
 
 If you like this project, give it a ⭐ on GitHub!
